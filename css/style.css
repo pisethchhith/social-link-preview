@@ -67,6 +67,13 @@ h1 {
     padding: 0.9375em 0em;
     text-align: center;
     border-radius: 0.5em;
+    transition: 250ms
+}
+
+.social-btn a:hover{
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%);
+    transition: ease-in-out 250ms;
 }
 
 @media screen and (max-width:480px) {
