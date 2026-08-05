@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(0, 0%, 8%);
+    color: #eee;
+}
+
+h1 {
+    text-transform: capitalize;
+    font-weight: 600;
+}
+
+
+.social-card-wrapper{
+    text-align: center;
+    background-color: hsl(0, 0%, 12%);
+    padding: 2em 3em;
+    border-radius: 1em;
+}
+
+.social-info {
+    margin: 1em 0;
+}
+
+.social-info .status {
+    color: hsl(75, 94%, 57%);
+    font-weight: 700;
+}
+
+.social-card-wrapper, .about-me {
+    margin-top: 2em;
+    font-weight: 400;
+}
+
+
+.social-card-wrapper img {
+    border-radius: 50%;
+}
+
+.social-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch; 
+    margin: 2em 0;
+    gap: 1em;
+}
+
+.social-btn a {
+    text-decoration: none;
+    background-color: hsl(0, 0%, 20%);
+    font-weight: 600;
+    color: #eee;
+    padding: 0.75em;
+    text-align: center;
+    border-radius: 0.5em;
+}
+
+@media screen and (max-width:400px) {
+    .social-card-wrapper{
+        padding: 2em;
+    }
+    
+}
+
+/*      footer      */
+
+.attribution { 
+    font-size: 0.6875rem; 
+    text-align: center; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
