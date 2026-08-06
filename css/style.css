@@ -90,8 +90,7 @@ h1 {
 
 .attribution { 
     font-size: 0.6875rem; 
-    text-align: center;
-    margin: 1em 0;
+    text-align: center; 
 }
 .attribution a { 
     color: hsl(228, 45%, 44%); 
